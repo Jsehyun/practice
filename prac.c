@@ -2,5 +2,5 @@
 
 int main()
 {
-    printf("git practice");
+    printf("git practicing");
 }
